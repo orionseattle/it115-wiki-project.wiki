@@ -1,4 +1,4 @@
 Welcome to the it115-wiki-project wiki!
 
-![](https://en.wikipedia.org/wiki/Wikipedia_logo#/media/File:Wikipedia-logo-v2.svg)
+![](https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg)
 
